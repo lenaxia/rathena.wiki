@@ -1,7 +1,7 @@
-This guide covers how to install rAthena on [CentOS](http://en.wikipedia.org/wiki/CentOS) and other [versions of Linux](http://en.wikipedia.org/wiki/List_of_Linux_distributions#RPM-based) that use [yum](http://en.wikipedia.org/wiki/Yellowdog_Updater,_Modified).
+This guide covers how to install rAthena on [CentOS 7](http://en.wikipedia.org/wiki/CentOS) and other [versions of Linux](http://en.wikipedia.org/wiki/List_of_Linux_distributions#RPM-based) that use [yum](http://en.wikipedia.org/wiki/Yellowdog_Updater,_Modified).
 
 # Requirements
-* CentOS or an RPM-based Linux that has the 'yum' command
+* CentOS 7 or an RPM-based Linux that has the 'yum' command
 * root access or access to an account that has [sudo privileges](http://en.wikipedia.org/wiki/Sudo)
 * an Internet connection to download install packages
 
@@ -9,7 +9,7 @@ This guide covers how to install rAthena on [CentOS](http://en.wikipedia.org/wik
 All of these commands will be typed at the [command-line interface](http://en.wikipedia.org/wiki/Command-line_interface).
 ## Install Prerequisites
 * Login to your server via [SSH](http://en.wikipedia.org/wiki/Secure_Shell), or if you are already logged into a [GUI](wikipedia:http://en.wikipedia.org/wiki/Graphical_user_interface) open a terminal window.
-* Unfortunately CentOS' original GCC package is outdated. It's needed to use the gcc version from the devtoolset repository to get an more up-to-date compiler:
+* Unfortunately the base GCC package provided by CentOS is outdated. It's required to use the gcc version from the devtoolset repository to get a more up-to-date compiler:
 ```sh
 sudo yum install centos-release-scl
 sudo yum install devtoolset-7-gcc devtoolset-7-gcc-c++
