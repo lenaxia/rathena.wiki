@@ -201,7 +201,7 @@ See [Hexing](Hexing).
 ### Data Folder
 
 1.  Download the most recent data folder [here](https://github.com/llchrisll/ROenglishRE).
-2.  Edit your [clientinfo.xml](Clientinfo) as needed.
+2.  Edit your [clientinfo.xml](Clientinfo.xml) as needed.
 
 ### Connect
 
