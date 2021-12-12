@@ -1,8 +1,3 @@
----
-title: Comments
-permalink: /Comments/
----
-
 A comment is something that is not read by the compiler or interpreter.
 
 Syntax
