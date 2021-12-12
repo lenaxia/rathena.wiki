@@ -196,12 +196,12 @@ Client Side
 
 ### Diff your client
 
-See [Hexing](/Hexing#Creating_custom_RagRE_client_using_a_DIFF_patcher "wikilink").
+See [Hexing](Hexing).
 
 ### Data Folder
 
-1.  Download the most recent data folder [here](http://svn6.assembla.com/svn/ClientSide/).
-2.  Edit your [clientinfo.xml](/Clientinfo "wikilink") as needed.
+1.  Download the most recent data folder [here](https://github.com/llchrisll/ROenglishRE).
+2.  Edit your [clientinfo.xml](Clientinfo) as needed.
 
 ### Connect
 
@@ -233,5 +233,3 @@ Before running your server, by default rAthena using 2015-11-04. If you want to 
 
 #endif // _CONFIG_CUSTOM_DEFINES_PRE_HPP_
 ````
-
-[Category:Configuration](/Category:Configuration "wikilink")
