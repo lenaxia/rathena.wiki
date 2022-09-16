@@ -1,7 +1,6 @@
 [Home](home)
 ## Getting Started
 * [Installation](installations) instructions
-* [Transitioning from SVN to GIT](http://rathena.org/board/topic/87120-transitioning-from-svn-to-git/)
 * [Connecting](connecting) & Starting rAthena
 
 ## Configure your Server
